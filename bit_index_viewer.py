@@ -129,7 +129,7 @@ class _BitIndexAction(idaapi.action_handler_t):
             f"Hex    : 0x{value:X}\n"
             f"Binary : {_format_binary(value)}\n"
             f"\n"
-            f"Set bit index{plural} ({count} bit{plural} set):\n"
+            f"Set bit indexes ({count} bit{plural} set):\n"
             f"  {bits_str}"
         )
 
